@@ -1,0 +1,127 @@
+/* --- 1. GOIBURUA ETA SIGILUAK --- */
+.header-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.sello-container {
+    width: 170px;
+    height: 170px;
+    background-color: white;
+    border: 5px solid #ffcc00;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    flex-shrink: 0;
+}
+
+.sello-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* --- 2. MENUA (HORIZONTAL ETA PUNTU GABE) --- */
+#top-menu {
+    background-color: #002b55;
+    padding: 10px 0;
+    border-bottom: 4px solid #ffcc00;
+    width: 100%;
+}
+
+#top-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#top-menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 5px 10px;
+}
+
+#top-menu ul li a:hover {
+    color: #ffcc00;
+}
+
+/* --- 3. ATALAK (1-9) ETA PANEL URDINAK (LEHENGO FORMATUA) --- */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.area-section {
+    background: white;
+    margin-bottom: 50px;
+    border-left: 15px solid #ffcc00; /* Ezkerreko marra hori lodi hori */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.area-section h2 {
+    background-color: #f8f8f8;
+    color: #002b55;
+    font-size: 2.2rem;
+    margin: 0;
+    padding: 20px 30px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Azpi-puntuak panel urdinarekin (2.1, 2.2, etab.) */
+.subgrupo {
+    background-color: #002b55; /* Panel urdina */
+    color: #ffcc00; /* Testu horia */
+    padding: 10px 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+}
+
+/* Eduki kutxa zuriak (Panelak) */
+.panel {
+    padding: 30px;
+    text-align: justify;
+    line-height: 1.8;
+    background-color: #ffffff;
+}
+
+/* Taulak */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background-color: #002b55;
+    color: white;
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+/* Mugikorretarako doikuntza */
+@media (max-width: 900px) {
+    .header-content { flex-direction: column; }
+}

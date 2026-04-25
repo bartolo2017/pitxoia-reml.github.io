@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Documentos Legales REML</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+#pdfBox {
+      display: none;
+      margin-top: 30px;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 5px;
+    }
+
+    .note {
+      font-size: 14px;
+      color: gray;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>📄 Documentos Legales REML</h2>
+
+<p class="note">
+Acceso público. La verificación del contenido requiere código.
+</p>
+
+<input type="password" id="code" placeholder="aske eta subiranoa">
+
+<button onclick="openSecure()">Dokumentuak</button>
+
+<div id="pdfBox" style="display:none;">
+  <h3>✔ Verificación correcta</h3>
+  <iframe src="./dokumentazioa-gaztelera.pdf" width="80%" height="600px"></iframe>
+</div>
+<script>
+function openSecure() {
+  const pass = document.getElementById("code").value;
+
+  if (pass === "aske eta subiranoa") {
+    // aukera 1: orri berean erakutsi PDF
+    document.getElementById("pdfBox").style.display = "block";
+
+    // edo aukera 2: beste orria ireki (hau nahi baduzu aktibatu)
+    // window.location.href = "documentos.html";
+
+  } else {
+    alert("Frase incorrecta");
+  }
+}
+</script>
+
+<h3>📑 Documentos oficiales (imágenes)</h3>
+
+<h4>Acreditación REML</h4>
+<a href="acreditacion REML.pdf" target="_blank">Ver PDF</a>
+
+<h4>ID REML (anverso)</h4><img src="img/id_reml_anverso.jpg" width="300">
+<h4>ID REML (reverso)</h4>
+<img src="img/id_reml_reverso.jpg" width="300">
+
+<h4>Pasaporte REML (cubierta)</h4>
+<img src="img/pasaporte_cubierta.jpg" width="300">
+
+<h4>Pasaporte REML (interior)</h4>
+<img src="img/pasaporte_interior.jpg" width="300">
+<script>
+function verify() {
+  const code = document.getElementById("code").value;
+
+  if (code === "aske eta subiranoa") {
+    document.getElementById("pdfBox").style.display = "block";
+  } else {
+    alert("Código incorrecto");
+  }
+}
+</script>
+
+</body>
+</html>
+
